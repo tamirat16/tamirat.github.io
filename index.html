@@ -450,6 +450,32 @@
             letter-spacing: -0.02em;
         }
 
+        .project-card-featured h3 {
+            margin: 1.5rem 0 0.65rem;
+        }
+
+        .project-description {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1.1rem;
+        }
+
+        .project-tags span {
+            padding: 0.3rem 0.55rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+        }
+
         .projects-subheading {
             margin: 3.5rem 0 0.5rem;
             font-size: clamp(1.4rem, 3vw, 1.8rem);
@@ -803,15 +829,22 @@
             <div class="shell">
                 <div class="section-heading">
                     <div>
-                        <p class="eyebrow">Hands-on learning</p>
+                        <p class="eyebrow">Homelab &amp; hands-on learning</p>
                         <h2 id="projects-title">Projects.</h2>
                     </div>
                     <p class="section-note">A few areas I've been exploring through practical work.</p>
                 </div>
                 <div class="projects-grid">
-                    <article class="project-card">
-                        <span class="project-number">01</span>
-                        <h3>Home Lab Setup</h3>
+                    <article class="project-card project-card-featured">
+                        <span class="project-number">01 / HOMELAB</span>
+                        <h3>Local AI Device Security Monitor</h3>
+                        <p class="project-description">A Windows security monitoring tool that reviews Defender status and security settings, running processes, listening ports, startup entries, installed software, and event logs. It uses an Ollama-hosted Llama 3.2 model as a local AI assistant to help explain security findings, keeping AI analysis on the device. Its checks are a read-only baseline, not a full security audit.</p>
+                        <div class="project-tags" aria-label="Technologies and focus areas">
+                            <span>OLLAMA</span>
+                            <span>LLAMA 3.2</span>
+                            <span>WINDOWS SECURITY</span>
+                            <span>LOCAL AI</span>
+                        </div>
                     </article>
                     <article class="project-card">
                         <span class="project-number">02</span>
