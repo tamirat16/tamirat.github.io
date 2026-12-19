@@ -657,6 +657,27 @@
             }
         }
 
+        @media (max-width: 600px) {
+            .navigation {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.35rem 1rem;
+                padding-block: 0.6rem;
+            }
+
+            .nav-links {
+                width: 100%;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.2rem clamp(0.55rem, 3vw, 0.85rem);
+            }
+
+            .nav-links a {
+                font-size: 0.78rem;
+                white-space: nowrap;
+            }
+        }
+
         @media (max-width: 480px) {
             .shell {
                 width: min(100% - 2rem, 1080px);
@@ -745,6 +766,7 @@
                 <a href="#it-support">Support</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
+                <a href="homelab.html">Home Lab</a>
                 <a href="#contact">Contact</a>
             </div>
         </nav>
@@ -845,6 +867,7 @@
                             <span>WINDOWS SECURITY</span>
                             <span>LOCAL AI</span>
                         </div>
+                        <a class="button button-secondary" href="homelab.html">View Home Lab project <span aria-hidden="true">↗</span></a>
                     </article>
                     <article class="project-card">
                         <span class="project-number">02</span>
